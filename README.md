@@ -1,6 +1,23 @@
-Weather Application
-• Built a responsive weather application using React and Tailwind CSS
-• Integrated Open-Meteo APIs for real-time weather data
-• Implemented dynamic weather icons, animations and weather-based UI themes
-• Added loading states, error handling and responsive layouts
-• Deployed application on Vercel
+# Weather App
+
+A responsive weather application built with React, Tailwind CSS and Framer Motion.
+
+## Features
+
+- Real-time weather search
+- Dynamic weather icons
+- Weather-based animated backgrounds
+- Humidity, Wind and Pressure information
+- Responsive design
+- Smooth animations
+
+## Tech Stack
+
+- React
+- Tailwind CSS
+- Framer Motion
+- Open-Meteo API
+
+## Live Demo
+
+https://weather-app-eta-flax-70.vercel.app
